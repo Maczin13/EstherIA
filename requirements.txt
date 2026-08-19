@@ -1,0 +1,14 @@
+streamlit
+cryptography
+python-dotenv
+firebase-admin
+langchain-chroma
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+requests
+pypdf
+duckduckgo-search
+chromadb

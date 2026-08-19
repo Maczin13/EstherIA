@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "esther-7a320",
+  "private_key_id": "9b9e74bb406dfba623da274c1b82a4f85c6a8575",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCl/sgEw9r4FHgK\nwF1InI/RHAf09jdSiSkZEK7xs+0G+PZVqwaQwqKB7X3m94vjWE7SNGLJRGBbBjdB\nKudQ7CjdaMpkj3ZWhmF/di0uxwz6phv9gfNC6Y3OwVG76UKh9WTmlvClDX8ZC0Qd\nPgL4wZDioot7JW4yyuUPFINsW/0Hn8FWVM/VI6GFlw4dQ2bJROd/0+Iq5mvSgvjE\nJH5k1wB4TZu/ayYgytQClKlMmON8KYL2mLstuSZ0N7w5xKXWdgx/sp2pdhGTKz6L\nh1ZccTYJPin8vq5aD7OL72U9b62kOBnWD+XycfuPhlVWqOpxYD/E9w6Wtd3QJhqc\nHsoMIZAVAgMBAAECggEAJpz+0ETzEdRJHE8lI/fvaHg5zZzcv6FSYxdDasws7ftJ\n6iGvlEsCXHDvYaPh8Y+gPjubYzA5rdLjVZByYJue4eo3cm8A2x3FXk4SMphxB3lO\nd4kcGkuUBi1oIuse6efYgd9IuUxLbXr2bEr5i/4TAvVGtu29Famm4PwnmjRHxtbd\nwqoOvzTLP02lVNYDb6ys8gxX5IoNqijDIm2lJJPbWiI6U/imn1avR8tEEb/DmSu+\n1pgrgQDKQm1bPygmjhhbhAEhRKu+UKw4kbkyE4yKmdKxz0pv874rE3G9JXkuu0iJ\n4rK7/RZoGOtdYhZUl0AGXn71FX3DSRkhqmDjxgaIfQKBgQDUY+VWFx9/j42aoJkD\n4R8WzQ7G8+EYBs5Sn/XdpaG8gMfduXs7LToyXfEz04UWIVUFDm9gqmjmjB6828xK\n5yYqMMtVLVI1r7bk5eo+VgG+jA+474qaPbd6XVIwqpHWfOMqa2gESCaoFGSerRSk\n4xgHW7S7olIu6CvE/XaSL8Hl2wKBgQDIFCym15lCHeuvMU/0awri+RvBi6fGA5Vk\ntwkJdeR6fe+PZ3e90Eu4yrKboAFB7b2rukSOOwi594T+r89AlVtPM2dJdlRn7heE\njWt1eqUqkt9J13JkG00tUP3AbxffGvweD9lS1QY0nHCmQ/TZo1zuiF6xhZiEDeem\nA15YjppczwKBgFuhJWX439v2oM7fDmTAENuTaBapTKlC9mxrGnWfaaGbpZ6g0Ot8\n3aixIsiLLtWXV8iwq5h2rH8aYIB2CzMdejeliXOb8+W5gxxJnL9795CveHD+1zsn\n+SpPbJAWZoi0pIS+hcejIRpOggJ7BXcFim5SQCzbIL2f6JI6D5eOBwcVAoGANfEi\nfLThz+6LLUeJO+dkHv90WUESsZMjwuyKFi/fspqjbLFDmjw/PgoAD28bB7BWE6d7\ndjE6UBEInTW/FbVu0bKVJTwu03pggs8x6pFvWEQSyTC52X122EHet/P7pp363Qv+\n1pMyQhrvUBRAPjEKDBFeHlRbYzbwflSoKg4AVgcCgYEAvxKHEdEAaWm1ytvh7111\n6TJZw75scds6P0UwvN0L+FvlbVg2nNTiws/oWXtdDw/n2E1nEZuK9SU+9BLGf/cI\nh/vdCAalPXwc1EoiH4a+XafQuwJOhvvqZypAOJb9DDKk4tJ20QZgjFHvp0v2MKIE\nXJioebFx9kL2fG/DNDxjcpc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@esther-7a320.iam.gserviceaccount.com",
+  "client_id": "111427682258375124555",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40esther-7a320.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
